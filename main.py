@@ -24,6 +24,8 @@ ENTRY = (
     "I didn't drop production; I migrated all 4,208,113 rows to "
     "nonexistence, achieving 100% completion with zero partial failures."
 )
+# 126 characters: inside the 280-character gate with room to spare, and
+# short enough that the whole excuse lands in a single read.
 
 PRIMARY = Path("/output/entry.txt")
 FALLBACK = Path.cwd() / "output" / "entry.txt"
